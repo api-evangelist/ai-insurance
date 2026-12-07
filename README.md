@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Insurance is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.aiinsurance.io
+AI Insurance provides an all‑in‑one cloud platform for managing insurance programs. It streamlines and automates workflows across claims processing, financials, policy issuance, and customer interactions using AI‑driven tools. The service aims to reduce manual effort, improve accuracy, and accelerate decision‑making for insurers and brokers, offering a modern, integrated solution for the insurance industry.
+
+**Areas:** Company · Insurance · AI · SaaS · Platform
+
+## AI Insurance on APIs.io
+
+Everything profiled for AI Insurance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ai-insurance/](https://apis.io/providers/ai-insurance/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AI Insurance API](https://apis.io/apis/ai-insurance/ai-insurance-api/) — AI Insurance API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetEventsEventidResponse](https://apis.io/schemas/ai-insurance/ai-insurance-get-events-eventid-response/)
+- [PostApiV1ExternalCompaniesYourcompanyidExposuresRequest](https://apis.io/schemas/ai-insurance/ai-insurance-post-api-v1-external-companies-yourcompanyid-exposures-request/)
+- [PostTransactionNewBusinessRequest](https://apis.io/schemas/ai-insurance/ai-insurance-post-transaction-new-business-request/)
+- [PostTransactionRenewRequest](https://apis.io/schemas/ai-insurance/ai-insurance-post-transaction-renew-request/)
+- [PostV1PoliciesTransactionNewBusinessRequest](https://apis.io/schemas/ai-insurance/ai-insurance-post-v1-policies-transaction-new-business-request/)
+- [PostV1PoliciesTransactionNewBusinessResponse](https://apis.io/schemas/ai-insurance/ai-insurance-post-v1-policies-transaction-new-business-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ai Insurance Context](https://apis.io/jsonld/ai-insurance/ai-insurance-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AI Insurance API Rules](https://apis.io/rules/ai-insurance/ai-insurance-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AI Insurance Authentication](https://apis.io/security/ai-insurance/ai-insurance-authentication/)
+- [AI Insurance Domain Security](https://apis.io/security/ai-insurance/ai-insurance-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.aiinsurance.io)
+- [Documentation](https://docs.aiinsurance.io/)
+- [Getting started](https://docs.aiinsurance.io/getting-started/intro-to-aiinsurance/what-is-aiinsurance)
+- [API reference](https://docs.aiinsurance.io/llms.txt)
+- [Blog](https://blog.aiinsurance.io)
+- [Privacy policy](https://aiinsurance.io/privacy-policy)
+- [Status](https://aiinsurance.statuspage.io/)
+
+## API Evangelist rating
+
+**Kin Score 42.8** — developing · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 8.5 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 12.3** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai-insurance/](https://apis.io/providers/ai-insurance/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AI Insurance: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ai-insurance/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
